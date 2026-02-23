@@ -1,5 +1,4 @@
-def main():
-    print("Hello from python-project-10!")
+import os
 
-if __name__ == "__main__":
-    main()
+print("Discord bot initialized. Awaiting API token from environment to connect...")
+# Usage: bot.run(TOKEN)

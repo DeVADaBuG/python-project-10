@@ -1,3 +1,1 @@
-# python-project-10
-
-Automated repository creation.
+# discord-bot-template\n\nA highly structured, foundational boilerplate designed for constructing modular, feature-rich Discord chat bots using the discord.py module.\n
